@@ -124,3 +124,4 @@ body{overflow-x:clip;background:radial-gradient(ellipse at 85% 9%,rgba(22,39,75,
 /* Site integration: shared fixed nav + overrides for css/style.css globals */
 #main{padding-top:64px}
 .site-footer{display:block;text-align:left;align-items:normal}
+@media(max-width:620px){.intro-luminous{overflow-x:clip}}
